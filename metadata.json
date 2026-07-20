@@ -1,0 +1,6 @@
+{
+  "name": "WRDC Management Portal",
+  "description": "An all-in-one management platform for the Women Rights & Development Center (WRDC), Janakpurdham, Nepal, featuring Member & Case Management, Training tracking, Financial ledgers, bilingual support, and a complete Flutter source code studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
